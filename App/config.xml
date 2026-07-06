@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<widget android-versionCode="1000000" id="com.windexs.name" version="1.0.0.0" xmlns="http://www.w3.org/ns/widgets" xmlns:android="http://schemas.android.com/apk/res/android" xmlns:cdv="http://cordova.apache.org/ns/1.0">
+    <feature name="CDVWebViewEngine">
+        <param name="ios-package" value="CDVWebViewEngine" />
+    </feature>
+    <feature name="LaunchScreen">
+        <param name="ios-package" value="CDVLaunchScreen" />
+    </feature>
+    <feature name="LocalStorage">
+        <param name="ios-package" value="CDVLocalStorage" />
+    </feature>
+    <feature name="Console">
+        <param name="ios-package" value="CDVLogger" />
+        <param name="onload" value="true" />
+    </feature>
+    <feature name="HandleOpenUrl">
+        <param name="ios-package" value="CDVHandleOpenURL" />
+        <param name="onload" value="true" />
+    </feature>
+    <feature name="IntentAndNavigationFilter">
+        <param name="ios-package" value="CDVIntentAndNavigationFilter" />
+        <param name="onload" value="true" />
+    </feature>
+    <feature name="GestureHandler">
+        <param name="ios-package" value="CDVGestureHandler" />
+        <param name="onload" value="true" />
+    </feature>
+    <feature name="StatusBarInternal">
+        <param name="ios-package" value="CDVStatusBarInternal" />
+        <param name="onload" value="true" />
+    </feature>
+    <feature name="InAppBrowser">
+        <param name="ios-package" value="CDVWKInAppBrowser" />
+        <param name="onload" value="true" />
+    </feature>
+    <feature name="StatusBar">
+        <param name="ios-package" value="CDVStatusBar" />
+        <param name="onload" value="true" />
+    </feature>
+    <name>Windexs</name>
+    <description>Поисковая система Windexs</description>
+    <author email="windexs@bk.ru" href="https://windexs.ru" />
+    <allow-intent href="http://*/*" />
+    <allow-intent href="https://*/*" />
+    <allow-navigation href="https://*/*" />
+    <allow-navigation href="blob:*" />
+    <icon density="xxxhdpi" height="512" src="www/icons/Иконка-512.png" width="512" />
+    <icon height="256" src="www/icons/Иконка-256.png" width="256" />
+    <icon density="xhdpi" height="128" src="www/icons/Иконка-128.png" width="128" />
+    <icon density="mdpi" height="64" src="www/icons/Иконка-64.png" width="64" />
+    <icon height="32" src="www/icons/Иконка-32.png" width="32" />
+    <icon height="16" src="www/icons/Иконка-16.png" width="16" />
+    <access origin="*" />
+    <config-file parent="NSCameraUsageDescription" target="*-Info.plist">
+        <string>This allows the app to use interactive camera input.</string>
+    </config-file>
+    <config-file parent="NSMicrophoneUsageDescription" target="*-Info.plist">
+        <string>This allows the app to use interactive microphone input.</string>
+    </config-file>
+    <splash src="www/icons/default@2x~universal~anyany.png" />
+    <edit-config file="*-Info.plist" mode="merge" target="CFBundleDisplayName">
+        <string>Windexs</string>
+    </edit-config>
+    <preference name="AllowInlineMediaPlayback" value="true" />
+    <preference name="DisallowOverscroll" value="true" />
+    <preference name="EnableViewportScale" value="false" />
+    <preference name="MediaPermissionGrantType" value="grantIfSameHostElsePrompt" />
+    <preference name="MediaTypesRequiringUserActionForPlayback" value="none" />
+    <preference name="SuppressesIncrementalRendering" value="false" />
+    <preference name="SuppressesLongPressGesture" value="false" />
+    <preference name="Suppresses3DTouchGesture" value="false" />
+    <preference name="StatusBarOverlaysWebView" value="true" />
+    <preference name="StatusBarStyle" value="lightcontent" />
+    <preference name="orientation" value="portrait" />
+    <preference name="fullscreen" value="false" />
+    <preference name="LoadUrlTimeoutValue" value="120000" />
+    <preference name="AutoHideSplashScreen" value="false" />
+    <preference name="ShowSplashScreenSpinner" value="false" />
+    <preference name="InspectableWebview" value="true" />
+    <preference name="scheme" value="app" />
+    <preference name="hostname" value="localhost" />
+    <preference name="PreferredContentMode" value="mobile" />
+    <preference name="deployment-target" value="15.0" />
+</widget>
